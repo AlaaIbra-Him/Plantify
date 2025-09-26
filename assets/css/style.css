@@ -1,0 +1,19 @@
+.hero{
+background-color: #004F44;
+height:fit-content;
+}
+.btn_shop{
+    align-self: center;
+}
+.contact{
+    background-image: url(../imgs/image\ 13.png);
+    height: 50vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.contact{
+    color: #9C6955;
+}
+.footer{
+    background-color: #004F44;
+}
